@@ -1,6 +1,58 @@
 // One entry per car analysis. Newest first.
 const CARS = [
   {
+    id: "palisade-sel-premium-awd",
+    name: "2027 Hyundai Palisade SEL Premium AWD (gas 3.5 V6)",
+    short: "Palisade",
+    date: "2026-12-12",
+    deal: "Lease · 36 mo · 12k mi/yr · $2,000 down · tax & fees rolled in · Tier 1",
+    columns: ["MSRP-based", "Fair", "Aggressive"],
+    rows: [
+      ["Monthly payment (all-in)", "$727", "$637", "$586"],
+      ["Effective /mo (incl. $2,000 down)", "$782", "$692", "$642"],
+      ["Selling price (MSRP $50,560)", "$50,560", "$49,060", "$47,510"],
+      ["Discount asked", "$0", "$1,500 (3%)", "$3,050 (6%)"],
+      ["Money factor (APR)", "0.00290 (7.0%) marked up", "0.00247 (5.9%) buy rate", "0.00247 (5.9%) buy rate"],
+      ["Residual", "70% = $35,392", "70% = $35,392", "70% = $35,392"],
+      ["NJ tax rolled in (6.625% + 0.4% luxury)", "$1,979", "$1,751", "$1,623"]
+    ],
+    notes: [
+      {
+        title: "Gas vs hybrid: take the hybrid",
+        items: [
+          "The Palisade Hybrid SEL Premium AWD is about the same payment ($633 fair vs $637), because its lower money factor offsets its ~$1,000 higher MSRP.",
+          "The hybrid also saves roughly $50/mo in fuel at 12k mi/yr (~21 vs ~32 mpg). With equal payments, the gas model only makes sense if you prefer the V6 or find a much bigger discount on one."
+        ]
+      },
+      {
+        title: "Included in every column",
+        items: [
+          "Acquisition fee $650, doc fee $799, registration/title ~$400, tire fee $7.50, NJ tax. All rolled in. $2,000 = cap cost reduction."
+        ]
+      },
+      {
+        title: "Assumptions",
+        items: [
+          "MSRP $50,560 = typical local AWD unit with options (listings $50,225-$50,890; base $49,250 incl. destination).",
+          "Official Hyundai offer: $499/mo, $3,999 due, net cap $45,750, residual $34,967 = 71% at 10k (ends Jan 4, 2027). 70% at 12k assumed. Verify.",
+          "Money factor 0.00247 back-solved from that offer. The ad already prices the car ~$650 under MSRP. No Hyundai lease cash found for this trim."
+        ]
+      },
+      {
+        title: "Market and when each offer gets accepted",
+        items: [
+          "35 new 2027 SEL Premium units within 50 mi on Edmunds. Nearly all are listed at MSRP; one dealer 6 mi away is ~$355 under. The oldest unit checked had 50 days listed (gray).",
+          "Fair ($637): likely with competing written quotes. Aggressive ($586): Dec 27-31 push or a unit that has sat 60+ days.",
+          "Palisade demand is strong, so expect less give than on the Santa Fe."
+        ]
+      }
+    ],
+    sources: [
+      ["Hyundai official offers", "https://www.hyundaiusa.com/us/en/offers"],
+      ["Edmunds Palisade SEL Premium inventory", "https://www.edmunds.com/inventory/srp.html?make=hyundai&model=hyundai%7Cpalisade&inventorytype=new&radius=50&zip=08502&year=2027-2027&trim=sel-premium"]
+    ]
+  },
+  {
     id: "sorento-x-line-sx-awd",
     name: "2027 Kia Sorento X-Line SX AWD (gas 2.5T)",
     short: "Sorento SX",
