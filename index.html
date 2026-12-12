@@ -77,6 +77,7 @@
 </script>
 <script>
 function init() {
+  CARS.sort((a, b) => a.short.localeCompare(b.short));
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const tabs = document.getElementById("tabs");
   const panels = document.getElementById("panels");
