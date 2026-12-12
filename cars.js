@@ -1,6 +1,60 @@
 // One entry per car analysis. Newest first.
 const CARS = [
   {
+    id: "santa-fe-calligraphy-awd",
+    name: "2027 Hyundai Santa Fe Calligraphy AWD (gas 2.5T)",
+    short: "Santa Fe Calligraphy",
+    date: "2026-12-12",
+    deal: "Lease · 36 mo · 12k mi/yr · $2,000 down · tax & fees rolled in · Tier 1",
+    columns: ["MSRP-based", "Fair", "Aggressive"],
+    rows: [
+      ["Monthly payment (all-in)", "$778", "$637", "$568"],
+      ["Effective /mo (incl. $2,000 down)", "$834", "$692", "$623"],
+      ["Selling price (MSRP $52,500)", "$52,500", "$49,350", "$47,250"],
+      ["Discount asked (before lease cash)", "$0", "$3,150 (6%)", "$5,250 (10%)"],
+      ["Money factor (APR)", "0.00290 (7.0%) marked up", "0.00250 (6.0%) buy rate", "0.00250 (6.0%) buy rate"],
+      ["Residual", "66% = $34,650", "66% = $34,650", "66% = $34,650"],
+      ["Hyundai lease cash", "$1,000", "$1,000", "$1,000"],
+      ["NJ tax rolled in (6.625% + 0.4% luxury)", "$2,108", "$1,751", "$1,577"]
+    ],
+    notes: [
+      {
+        title: "Vs Limited and Palisade",
+        items: [
+          "About $67/mo more than the Santa Fe Limited at fair ($637 vs $570): residual is 66% vs 69% and MSRP is ~$3,350 higher.",
+          "About the same as the Palisade Hybrid SEL Premium ($633 fair), which is bigger and a hybrid (~$90/mo less fuel). Calligraphy gets you the nicer interior.",
+          "Hybrid Calligraphy not recommended: Santa Fe hybrid residual runs ~5 pts lower and gets no lease cash."
+        ]
+      },
+      {
+        title: "Included in every column",
+        items: [
+          "Acquisition fee $650, doc fee $799, registration/title ~$400, tire fee $7.50, NJ tax. All rolled in. $2,000 = cap cost reduction."
+        ]
+      },
+      {
+        title: "Assumptions",
+        items: [
+          "MSRP $52,500 = typical local unit with options (listings $52,090-$53,200; base $51,300 incl. destination).",
+          "Residual: official Hyundai offer ($519/mo, $3,999 due, Dec 5 - Jan 4) shows $34,371 on $51,300 = 67% at 10k. 66% at 12k assumed. Verify.",
+          "Money factor 0.00250 back-solved from the official offer, same as every other Santa Fe trim. The ad already prices the car ~$2,650 under MSRP ($1,000 lease cash + dealer contribution)."
+        ]
+      },
+      {
+        title: "Market and when each offer gets accepted",
+        items: [
+          "43 Calligraphy units within 50 mi on Edmunds. A Serenity White unit 13 mi away ($52,760 MSRP) has been listed 133 days: the aggressive target.",
+          "A dealer 6 mi away already advertises one at $49,870 on a $52,225 MSRP (~$2,350 off before lease cash; gray, so excluded).",
+          "Fair ($637): achievable now. Aggressive ($568): on the 133-day unit or during the Dec 27-31 push. Program ends Jan 4, 2027."
+        ]
+      }
+    ],
+    sources: [
+      ["Hyundai official offers", "https://www.hyundaiusa.com/us/en/offers"],
+      ["Edmunds Calligraphy inventory", "https://www.edmunds.com/inventory/srp.html?make=hyundai&model=hyundai%7Csanta-fe&inventorytype=new&trim=calligraphy&radius=50&zip=08502"]
+    ]
+  },
+  {
     id: "carnival-hybrid-ex",
     name: "2027 Kia Carnival Hybrid EX (FWD)",
     short: "Carnival HEV",
@@ -62,7 +116,7 @@ const CARS = [
   {
     id: "santa-fe-limited-awd",
     name: "2027 Hyundai Santa Fe Limited AWD (gas 2.5T)",
-    short: "Santa Fe",
+    short: "Santa Fe Limited",
     date: "2026-12-12",
     deal: "Lease · 36 mo · 12k mi/yr · $2,000 down · tax & fees rolled in · Tier 1",
     columns: ["MSRP-based", "Fair", "Aggressive"],
