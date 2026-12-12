@@ -3,6 +3,7 @@ const CARS = [
   {
     id: "carnival-hybrid-ex",
     name: "2027 Kia Carnival Hybrid EX (FWD)",
+    short: "Carnival HEV",
     date: "2026-12-12",
     deal: "Lease · 36 mo · 12k mi/yr · $2,000 down · tax & fees rolled in · Tier 1",
     columns: ["MSRP-based", "Fair", "Aggressive"],
@@ -61,6 +62,7 @@ const CARS = [
   {
     id: "santa-fe-limited-awd",
     name: "2027 Hyundai Santa Fe Limited AWD (gas 2.5T)",
+    short: "Santa Fe",
     date: "2026-12-12",
     deal: "Lease · 36 mo · 12k mi/yr · $2,000 down · tax & fees rolled in · Tier 1",
     columns: ["MSRP-based", "Fair", "Aggressive"],
@@ -126,6 +128,7 @@ const CARS = [
   {
     id: "telluride-hybrid-ex-awd",
     name: "2027 Kia Telluride Hybrid EX AWD",
+    short: "Telluride HEV",
     date: "2026-12-12",
     deal: "Lease · 36 mo · 12k mi/yr · $2,000 down · tax & fees rolled in · Tier 1",
     columns: ["MSRP-based", "Fair", "Aggressive"],
@@ -188,6 +191,7 @@ const CARS = [
   {
     id: "palisade-hybrid-sel-premium-awd",
     name: "2027 Hyundai Palisade Hybrid SEL Premium AWD",
+    short: "Palisade HEV",
     date: "2026-12-12",
     deal: "Lease · 36 mo · 12k mi/yr · $2,000 down · tax & fees rolled in · Tier 1",
     columns: ["MSRP-based", "Fair", "Aggressive"],
