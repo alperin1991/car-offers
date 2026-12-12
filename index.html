@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Car Offers</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --muted:#667085; --line:#e4e7ec; --accent:#1f6feb; --fair:#e8f1ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  header { max-width:960px; margin:0 auto; padding:28px 20px 8px; }
+  h1 { margin:0; font-size:24px; }
+  nav { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+  nav a { font-size:13px; padding:4px 10px; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--ink); text-decoration:none; }
+  main { max-width:960px; margin:0 auto; padding:8px 20px 40px; }
+  section.car { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; margin:16px 0; }
+  h2 { margin:0; font-size:19px; }
+  .meta { color:var(--muted); font-size:13px; margin:4px 0 14px; }
+  .scroll { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; min-width:560px; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap; }
+  th:first-child, td:first-child { text-align:left; white-space:normal; }
+  thead th { font-size:13px; color:var(--muted); font-weight:600; }
+  tbody tr:first-child td { font-weight:700; font-size:16px; }
+  td.fair, th.fair { background:var(--fair); }
+  h3 { font-size:15px; margin:18px 0 4px; }
+  ul { margin:0; padding-left:20px; }
+  li { margin:3px 0; }
+  .sources { font-size:13px; color:var(--muted); margin-top:16px; }
+  .sources a { color:var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Car Offers</h1>
+  <nav id="nav"></nav>
+</header>
+<main id="cars"></main>
+<script src="cars.js"></script>
+<script>
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const nav = document.getElementById("nav");
+  const main = document.getElementById("cars");
+  for (const car of CARS) {
+    nav.insertAdjacentHTML("beforeend", `<a href="#${car.id}">${esc(car.name)}</a>`);
+    const fairIdx = car.columns.indexOf("Fair") + 1;
+    const head = ["", ...car.columns].map((c, i) => `<th class="${i === fairIdx ? "fair" : ""}">${esc(c)}</th>`).join("");
+    const body = car.rows.map(r => `<tr>${r.map((c, i) => `<td class="${i === fairIdx ? "fair" : ""}">${esc(c)}</td>`).join("")}</tr>`).join("");
+    const notes = car.notes.map(n => `<h3>${esc(n.title)}</h3><ul>${n.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>`).join("");
+    const src = car.sources.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(" · ");
+    main.insertAdjacentHTML("beforeend", `
+      <section class="car" id="${car.id}">
+        <h2>${esc(car.name)}</h2>
+        <div class="meta">${esc(car.deal)} · analyzed ${esc(car.date)}</div>
+        <div class="scroll"><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>
+        ${notes}
+        <div class="sources">Sources: ${src}</div>
+      </section>`);
+  }
+</script>
+</body>
+</html>
