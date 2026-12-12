@@ -69,8 +69,14 @@
   </div>
 </header>
 <main id="panels"></main>
-<script src="cars.js"></script>
 <script>
+  const s = document.createElement("script");
+  s.src = "cars.js?v=" + Date.now();
+  s.onload = () => init();
+  document.head.appendChild(s);
+</script>
+<script>
+function init() {
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const tabs = document.getElementById("tabs");
   const panels = document.getElementById("panels");
@@ -138,6 +144,7 @@
   });
   window.addEventListener("hashchange", () => show(location.hash.slice(1)));
   show(location.hash.slice(1));
+}
 </script>
 </body>
 </html>
