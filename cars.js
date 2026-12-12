@@ -1,6 +1,68 @@
 // One entry per car analysis. Newest first.
 const CARS = [
   {
+    id: "telluride-hybrid-ex-awd",
+    name: "2027 Kia Telluride Hybrid EX AWD",
+    date: "2026-12-12",
+    deal: "Lease · 36 mo · 12k mi/yr · $2,000 down · tax & fees rolled in · Tier 1",
+    columns: ["MSRP-based", "Fair", "Aggressive"],
+    rows: [
+      ["Monthly payment (all-in)", "$683", "$612", "$570"],
+      ["Effective /mo (incl. $2,000 down)", "$739", "$668", "$626"],
+      ["Selling price (MSRP $50,800)", "$50,800", "$49,800", "$48,500"],
+      ["Discount asked", "$0", "$1,000 (2%)", "$2,300 (4.5%)"],
+      ["Money factor (APR)", "0.00255 (6.1%) marked up", "0.00215 (5.2%) buy rate", "0.00215 (5.2%) buy rate"],
+      ["Residual", "71% = $36,068", "71% = $36,068", "71% = $36,068"],
+      ["Lease cash / rebates", "$0", "$0", "$0 ($546 if $750 conquest applies)"],
+      ["NJ tax rolled in (6.625% + 0.4% luxury)", "$1,868", "$1,689", "$1,583"]
+    ],
+    notes: [
+      {
+        title: "Included in every column",
+        items: [
+          "Kia acquisition fee $650, doc fee $799, registration/title ~$400, tire fee $7.50, NJ tax. All rolled in.",
+          "$2,000 treated as cap cost reduction. Lease-end termination fee up to $400; overage $0.20/mile.",
+          "There is no 'Select' trim; EX is the base hybrid trim (AWD +$2,000). Base MSRP $48,490 + $1,545 destination = $50,035."
+        ]
+      },
+      {
+        title: "Assumptions",
+        items: [
+          "MSRP $50,800 = typical non-black local EX AWD unit with minor options (local listings $50,285-$51,995).",
+          "Residual: Kia's official 08502 offer shows $36,025 on $50,035 = 72% at 10k. 71% at 12k assumed (-1 pt). Verify.",
+          "Money factor 0.00215 back-solved from Kia's official offer ($489/mo, 36 mo, $3,999 due incl. $2,860 cap reduction), assuming the ad is priced at MSRP. Demand the buy rate in writing.",
+          "Official program expires Jan 4, 2027 (must take delivery by then)."
+        ]
+      },
+      {
+        title: "Market and when each offer gets accepted",
+        items: [
+          "17 new EX AWD units within 50 mi on Edmunds. Most priced at MSRP including dealer fees; some North Brunswick units of other trims are advertised ~$2,000 over MSRP.",
+          "Oldest local units have been listed 53-59 days (both Ebony Black, so excluded); non-black units are newer. Units turn in under ~2 months: moderate demand, less room than the Palisade.",
+          "Fair ($612): realistic now, essentially MSRP with the doc fee absorbed plus a little. Get written quotes from several dealers (Bridgewater, North Brunswick and others within 50 mi).",
+          "Aggressive ($570): needs a unit that has sat 45-60+ days, or the Dec 27-31 year-end push / just before Jan 4. Below ~$560 would need >5% off or a stacked bonus."
+        ]
+      },
+      {
+        title: "Possible extras (not in numbers)",
+        items: [
+          "Kia loyalty $750 and conquest $750 reported for Dec 2026. Conquest usually excludes Hyundai Motor Group brands (Hyundai/Genesis), so a Genesis likely won't qualify. Ask anyway; $750 = about -$24/mo.",
+          "Military $500 exists (not applicable). Costco Auto Program: usually near fair price; use as a floor quote.",
+          "Negotiate selling price (before doc fee), never the monthly payment. Ask for MF, residual at 36/12k, and itemized fees by email."
+        ]
+      }
+    ],
+    sources: [
+      ["Kia official offers (ZIP-based)", "https://www.kia.com/us/en/offers/landing"],
+      ["Kia build & price", "https://www.kia.com/us/en/telluride-hybrid/build"],
+      ["Edmunds local inventory", "https://www.edmunds.com/new-kia-telluride-hybrid-for-sale-edison-nj/"],
+      ["RealCarTips Kia incentives", "https://www.realcartips.com/kia-incentives/"],
+      ["HyundaiHQ Kia Dec 2026", "https://hyundaihq.com/2026/12/kia-deals-2026-12/"],
+      ["TrueCar local listings", "https://www.truecar.com/new-cars-for-sale/listings/kia/location-bound-brook-nj/"],
+      ["NJ lease tax", "https://njfinancemanager.com/nj/lease-vs-finance-tax"]
+    ]
+  },
+  {
     id: "palisade-hybrid-sel-premium-awd",
     name: "2027 Hyundai Palisade Hybrid SEL Premium AWD",
     date: "2026-12-12",
