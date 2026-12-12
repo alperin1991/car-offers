@@ -1,6 +1,129 @@
 // One entry per car analysis. Newest first.
 const CARS = [
   {
+    id: "carnival-hybrid-ex",
+    name: "2027 Kia Carnival Hybrid EX (FWD)",
+    date: "2026-12-12",
+    deal: "Lease · 36 mo · 12k mi/yr · $2,000 down · tax & fees rolled in · Tier 1",
+    columns: ["MSRP-based", "Fair", "Aggressive"],
+    rows: [
+      ["Monthly payment (all-in)", "$672", "$583", "$538"],
+      ["Effective /mo (incl. $2,000 down)", "$727", "$638", "$594"],
+      ["Selling price (MSRP $45,800)", "$45,800", "$44,425", "$43,050"],
+      ["Discount asked", "$0", "$1,375 (3%)", "$2,750 (6%)"],
+      ["Money factor (APR)", "0.00247 (5.9%) marked up", "0.00207 (5.0%) buy rate", "0.00207 (5.0%) buy rate"],
+      ["Residual", "66% = $30,228", "66% = $30,228", "66% = $30,228"],
+      ["Bonus cash", "$0", "$250 (tagged units)", "$250 (tagged units)"],
+      ["NJ tax rolled in (6.625%; +0.4% only if price ≥ $45k)", "$1,839", "$1,522", "$1,417"]
+    ],
+    notes: [
+      {
+        title: "Hybrid vs gas: hybrid is worth it",
+        items: [
+          "Carnival has no AWD in any version (FWD only).",
+          "Gas EX fair: $553/mo. Hybrid EX fair: $583/mo, so +$30/mo.",
+          "Fuel at 12k mi/yr: gas ~21 mpg vs hybrid ~31 mpg at ~$3.10/gal saves ~$48/mo. Net: hybrid ~$18/mo cheaper, plus more low-end torque and quieter in town.",
+          "Kia program shows the same residual (67% at 10k) for gas and hybrid LXS, so the hybrid isn't penalized on the lease."
+        ]
+      },
+      {
+        title: "Included in every column",
+        items: [
+          "Kia acquisition fee $650, doc fee $799, registration/title ~$400, tire fee $7.50, NJ tax. All rolled in. $2,000 = cap cost reduction.",
+          "EX chosen as the package closest to the Palisade/Telluride picks (power sliding doors and liftgate, heated seats, SynTex)."
+        ]
+      },
+      {
+        title: "Assumptions",
+        items: [
+          "MSRP $45,800 = typical local Hybrid EX (listings $45,235-$46,965; base $43,690 + $1,545 destination).",
+          "Residual: Kia's official 08502 offer for the Hybrid LXS shows 67% at 10k ($28,833 on $43,035). EX assumed at 66% for 12k. Verify.",
+          "Money factor 0.00207 back-solved from the official Hybrid LXS offer ($449/mo, $3,999 due, $250 bonus cash). Offer only advertised on LX/LXS; ask for the EX buy rate. Program expires Jan 4, 2027."
+        ]
+      },
+      {
+        title: "Market and when each offer gets accepted",
+        items: [
+          "Plenty of supply: 47 new Carnival Hybrid EX units within 50 mi on Edmunds, priced roughly at MSRP. At least one non-black unit (Ceramic Silver) has been listed 78 days.",
+          "Fair ($583): realistic now with competing written quotes.",
+          "Aggressive ($538): target 60+ day units (like the 78-day silver one) or the Dec 27-31 year-end push.",
+          "Kia loyalty/conquest $750 reported for some models in Dec; Genesis likely not eligible for conquest. Ask."
+        ]
+      }
+    ],
+    sources: [
+      ["Kia official offers (ZIP-based)", "https://www.kia.com/us/en/offers/landing"],
+      ["Kia 2027 Carnival pricing", "https://www.morningstar.com/news/pr-newswire/20260706la97464/kia-announces-pricing-for-2027-carnival"],
+      ["Carnival Hybrid pricing", "https://autofinder.com/cars/kia/carnival-hybrid/2027"],
+      ["Edmunds local inventory", "https://www.edmunds.com/inventory/srp.html?make=kia&model=kia%7Ccarnival-hybrid&inventorytype=new&trim=ex&radius=50&zip=08502"]
+    ]
+  },
+  {
+    id: "santa-fe-limited-awd",
+    name: "2027 Hyundai Santa Fe Limited AWD (gas 2.5T)",
+    date: "2026-12-12",
+    deal: "Lease · 36 mo · 12k mi/yr · $2,000 down · tax & fees rolled in · Tier 1",
+    columns: ["MSRP-based", "Fair", "Aggressive"],
+    rows: [
+      ["Monthly payment (all-in)", "$687", "$570", "$503"],
+      ["Effective /mo (incl. $2,000 down)", "$742", "$626", "$559"],
+      ["Selling price (MSRP $49,150)", "$49,150", "$46,700", "$44,750"],
+      ["Discount asked (before lease cash)", "$0", "$2,450 (5%)", "$4,400 (9%)"],
+      ["Money factor (APR)", "0.00290 (7.0%) marked up", "0.00250 (6.0%) buy rate", "0.00250 (6.0%) buy rate"],
+      ["Residual", "69% = $33,914", "69% = $33,914", "69% = $33,914"],
+      ["Hyundai lease cash", "$1,000", "$1,000", "$1,000"],
+      ["NJ tax rolled in (6.625%; +0.4% only if price ≥ $45k)", "$1,877", "$1,582", "$1,333"]
+    ],
+    notes: [
+      {
+        title: "Hybrid vs gas: gas wins on a lease",
+        items: [
+          "Santa Fe Hybrid Limited AWD fair: ~$685/mo vs gas $570/mo, so +$115/mo.",
+          "Fuel at 12k mi/yr: gas ~23 mpg vs hybrid ~32 mpg saves only ~$38/mo.",
+          "Why: hybrid residual is 65% vs 70% for gas, the hybrid MSRP is ~$1,100 higher, and only the gas lease gets the $1,000 lease cash.",
+          "If buying instead of leasing: 0% APR for 60 months applies to both, which changes the math. Ask me to rerun as a purchase."
+        ]
+      },
+      {
+        title: "Trim choice",
+        items: [
+          "Limited is the package match for the Palisade SEL Premium (leather, ventilated front seats, sunroof, power liftgate).",
+          "Cheaper option: gas SEL AWD (official $389/mo ad, MSRP $41,290, 67% residual) lands around $485-$515/mo all-in (5-7% off) on these terms, with fewer features."
+        ]
+      },
+      {
+        title: "Included in every column",
+        items: [
+          "Acquisition fee $650, doc fee $799, registration/title ~$400, tire fee $7.50, NJ tax. All rolled in. $2,000 = cap cost reduction."
+        ]
+      },
+      {
+        title: "Assumptions",
+        items: [
+          "MSRP $49,150 = typical local Limited AWD unit with minor options (listings $49,055-$49,650; base $48,300 incl. destination).",
+          "Residual: official Hyundai offer (Dec 5 - Jan 4) shows $33,810 on $48,300 = 70% at 10k. 69% at 12k assumed. Verify.",
+          "Money factor 0.00250 back-solved from the official $479/mo offer. Identical 0.00250 across all Santa Fe gas and hybrid trims, so it's very likely the program rate.",
+          "The official ad already builds in ~$1,400 off MSRP (the $1,000 lease cash plus dealer contribution)."
+        ]
+      },
+      {
+        title: "Market and when each offer gets accepted",
+        items: [
+          "Soft demand: Hyundai is running its Winter Getaway event with 0% APR for 60 months, up to $2,750 purchase cash, and $1,000 lease cash.",
+          "29 new Limited AWD units within 50 mi on Edmunds. The oldest have been listed 114-115 days (black and gray, so excluded, but they show dealers are carrying aging stock). Nearest stocking dealer is about 13 mi away.",
+          "Fair ($570): achievable now at most dealers.",
+          "Aggressive ($503): needs a 90+ day unit or the Dec 27-31 year-end push. Total off would be ~$5,400 (11%) including lease cash. Doable on aged stock given current incentives.",
+          "Possible extra: Genesis-to-Hyundai loyalty unconfirmed. Ask."
+        ]
+      }
+    ],
+    sources: [
+      ["Hyundai official offers", "https://www.hyundaiusa.com/us/en/offers"],
+      ["Santa Fe Hybrid pricing", "https://cars.com/articles/how-much-is-the-2027-hyundai-santa-fe-531584/"],
+      ["Edmunds local inventory", "https://www.edmunds.com/inventory/srp.html?make=hyundai&model=hyundai%7Csanta-fe&inventorytype=new&trim=limited&drivetrain=all%20wheel%20drive&radius=50&zip=08502"]
+    ]
+  },
+  {
     id: "telluride-hybrid-ex-awd",
     name: "2027 Kia Telluride Hybrid EX AWD",
     date: "2026-12-12",
