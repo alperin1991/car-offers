@@ -1,6 +1,117 @@
 // One entry per car analysis. Newest first.
 const CARS = [
   {
+    id: "sorento-x-line-sx-awd",
+    name: "2027 Kia Sorento X-Line SX AWD (gas 2.5T)",
+    short: "Sorento SX",
+    date: "2026-12-12",
+    deal: "Lease · 36 mo · 12k mi/yr · $2,000 down · tax & fees rolled in · Tier 1",
+    columns: ["MSRP-based", "Fair", "Aggressive"],
+    rows: [
+      ["Monthly payment (all-in)", "$724", "$572", "$529"],
+      ["Effective /mo (incl. $2,000 down)", "$779", "$627", "$584"],
+      ["Selling price (MSRP $46,030)", "$46,030", "$44,180", "$42,830"],
+      ["Discount asked", "$0", "$1,850 (4%)", "$3,200 (7%)"],
+      ["Money factor (APR)", "0.00290 (7.0%) marked up", "0.00183 (4.4%) buy rate", "0.00183 (4.4%) buy rate"],
+      ["Residual", "65% = $29,920", "65% = $29,920", "65% = $29,920"],
+      ["NJ tax rolled in (6.625%, +0.4% if price ≥ $45k)", "$1,971", "$1,496", "$1,394"]
+    ],
+    notes: [
+      {
+        title: "Which SX",
+        items: [
+          "For 2027 the plain Sorento SX is FWD only. The AWD SX is the X-Line SX (2.5T, 281 hp). The hybrid has no plain SX for 2027: its only SX is the X-Line SX Prestige (see the Sorento SX HEV tab).",
+          "Gas vs hybrid: the hybrid SX Prestige is ~$56/mo more at fair, and saves ~$45/mo in fuel (about 23 vs 34 mpg at 12k mi/yr). It also adds the Prestige equipment, so the hybrid is roughly a wash against a gas X-Line SX Prestige (~$49.2k)."
+        ]
+      },
+      {
+        title: "Included in every column",
+        items: [
+          "Acquisition fee $650, doc fee $799, registration/title ~$400, tire fee $7.50, NJ tax. All rolled in. $2,000 = cap cost reduction."
+        ]
+      },
+      {
+        title: "Assumptions",
+        items: [
+          "MSRP $46,030 = X-Line SX listed locally ($46,030-$46,525).",
+          "Kia advertises no SX lease. Program taken from the official 2027 Sorento S AWD offer ($389/mo, $3,999 due, MSRP $38,985, residual $26,120 = 67% at 10k, ends Jan 4, 2027).",
+          "SX residual assumed 66% at 10k (higher trims usually run 1 pt lower) and 65% at 12k. Verify with the dealer.",
+          "Money factor 0.00183 back-solved from that offer assuming no dealer discount in the ad. If the ad assumed a discount, the real buy rate is higher. Ask the dealer for the buy rate.",
+          "No lease cash found: the $1,000 2027 Customer Cash appears to be purchase only. Ask whether it applies to a lease."
+        ]
+      },
+      {
+        title: "Market and when each offer gets accepted",
+        items: [
+          "56 new 2027 Sorentos within 50 mi, but stock is fresh (2027 launched this fall). The X-Line SX checked had 42 days listed. Some dealers list ~$490 over MSRP (add-ons).",
+          "Fair ($572): likely now with a written quote from 2-3 dealers. Aggressive ($529): realistic Dec 27-31 or on a unit that has sat 60+ days.",
+          "Not 2026: the 2026 lease residual is only 60%, which more than cancels its extra cash."
+        ]
+      }
+    ],
+    sources: [
+      ["Kia official Sorento offers", "https://www.kia.com/us/en/offers"],
+      ["Edmunds 2027 Sorento pricing", "https://www.edmunds.com/kia/sorento/2027/msrp/"],
+      ["Edmunds Sorento inventory", "https://www.edmunds.com/inventory/srp.html?make=kia&model=kia%7Csorento&inventorytype=new&radius=50&zip=08502&year=2027-2027"]
+    ]
+  },
+  {
+    id: "sorento-hybrid-x-line-sx-prestige-awd",
+    name: "2027 Kia Sorento Hybrid X-Line SX Prestige AWD",
+    short: "Sorento SX HEV",
+    date: "2026-12-12",
+    deal: "Lease · 36 mo · 12k mi/yr · $2,000 down · tax & fees rolled in · Tier 1",
+    columns: ["MSRP-based", "Fair", "Aggressive"],
+    rows: [
+      ["Monthly payment (all-in)", "$762", "$628", "$582"],
+      ["Effective /mo (incl. $2,000 down)", "$818", "$684", "$637"],
+      ["Selling price (MSRP $49,330)", "$49,330", "$47,830", "$46,380"],
+      ["Discount asked", "$0", "$1,500 (3%)", "$2,950 (6%)"],
+      ["Money factor (APR)", "0.00290 (7.0%) marked up", "0.00195 (4.7%) buy rate", "0.00195 (4.7%) buy rate"],
+      ["Residual", "66% = $32,558", "66% = $32,558", "66% = $32,558"],
+      ["NJ tax rolled in (6.625% + 0.4% luxury)", "$2,069", "$1,729", "$1,611"]
+    ],
+    notes: [
+      {
+        title: "Hybrid vs gas",
+        items: [
+          "For 2027 this is the only SX hybrid. It is ~$56/mo more than the gas X-Line SX at fair, and saves ~$45/mo in fuel (about 34 vs 23 mpg at 12k mi/yr). It also adds the Prestige equipment.",
+          "Against a gas X-Line SX Prestige (~$49.2k), the hybrid is roughly a wash after fuel, so pick on drive and features."
+        ]
+      },
+      {
+        title: "Included in every column",
+        items: [
+          "Acquisition fee $650, doc fee $799, registration/title ~$400, tire fee $7.50, NJ tax. All rolled in. $2,000 = cap cost reduction."
+        ]
+      },
+      {
+        title: "Assumptions",
+        items: [
+          "MSRP $49,330 = typical local unit ($49,330-$49,825).",
+          "Program taken from the official 2027 Sorento Hybrid EX AWD offer ($429/mo, $3,999 due, MSRP $42,385, residual $28,822 = 68% at 10k, ends Jan 4, 2027).",
+          "SX Prestige residual assumed 67% at 10k and 66% at 12k. Verify.",
+          "Money factor 0.00195 back-solved from that offer assuming no dealer discount in the ad. Ask the dealer for the buy rate.",
+          "No lease cash found."
+        ]
+      },
+      {
+        title: "Market and when each offer gets accepted",
+        items: [
+          "45 new Sorento Hybrids within 50 mi, mostly X-Line SX Prestige and EX. Stock is fresh: the oldest SX Prestige checked had 44 days listed (Volcanic Sand, $49,330). Hybrids discount less than gas.",
+          "One dealer ~40 mi away already lists an SX Prestige ~$300 under MSRP. Others list ~$490 over (add-ons).",
+          "Fair ($628): achievable now with competing quotes. Aggressive ($582): Dec 27-31 push or on a 60+ day unit.",
+          "Not 2026: the 2026 hybrid lease residual is only 61%."
+        ]
+      }
+    ],
+    sources: [
+      ["Kia official Sorento Hybrid offers", "https://www.kia.com/us/en/offers"],
+      ["Edmunds 2027 Sorento Hybrid pricing", "https://www.edmunds.com/kia/sorento-hybrid/2027/msrp/"],
+      ["Edmunds Sorento Hybrid inventory", "https://www.edmunds.com/inventory/srp.html?make=kia&model=kia%7Csorento-hybrid&inventorytype=new&radius=50&zip=08502"]
+    ]
+  },
+  {
     id: "santa-fe-calligraphy-awd",
     name: "2027 Hyundai Santa Fe Calligraphy AWD (gas 2.5T)",
     short: "Santa Fe Calligraphy",
